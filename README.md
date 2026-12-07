@@ -8,7 +8,7 @@ One original joke line, in the voice of a GPS unit talking to a driver who is
 completely lost. `main.py` writes it to `/output/entry.txt` (or to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` when that is set):
 
-> In 400 feet, turn left. I have never been here either, but I say it like I have.
+> In 400 feet, turn left. I have no idea where we are, but I say it like I do.
 
 ## Run it
 

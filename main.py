@@ -9,7 +9,7 @@ to ``/output``.
 
 import os
 
-JOKE = "In 400 feet, turn left. I have never been here either, but I say it like I have."
+JOKE = "In 400 feet, turn left. I have no idea where we are, but I say it like I do."
 
 
 def main() -> None:
